@@ -1,0 +1,16 @@
+{
+    "name": "ericsson/ws03-php",
+    "description": "Job seeker application",
+    "authors": [
+        {
+            "name": "Ericsson Mico Hipolito",
+            "email": "hipolitoericssonMico@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "Framework/",
+            "App\\": "App/"
+        }
+    }
+}
